@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>RAMU AUTOMOBILE | 24/7 Roadside Assistance</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">RAMU <span>AUTOMOBILE</span></a>
+    <a class="call-link" href="tel:+919391285351">Call Now</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">24/7 EMERGENCY ROADSIDE ASSISTANCE · 10 KM SERVICE RADIUS</div>
+      <h1>Vehicle trouble?<br><span>We’re here to help.</span></h1>
+      <p>Share your details and current location. Our team will contact you as soon as possible.</p>
+      <div class="hero-actions">
+        <a class="primary-link" href="#request">Request Assistance</a>
+        <a class="secondary-link" href="https://maps.app.goo.gl/bntu5YtYeNsr69fp6?g_st=ac" target="_blank" rel="noopener">Shop Location ↗</a>
+      </div>
+    </section>
+
+    <section class="panel" id="request">
+      <div class="section-heading">
+        <div><div class="eyebrow">EMERGENCY REQUEST</div><h2>Request help</h2></div>
+        <span class="live-pill">● Available 24/7</span>
+      </div>
+      <form id="request-form">
+        <div class="fields">
+          <label>Full name<input name="name" required minlength="2" maxlength="80" placeholder="Your name"></label>
+          <label>Phone number<input name="phone" type="tel" required minlength="10" maxlength="16" placeholder="Your contact number"></label>
+          <label>Vehicle type
+            <select name="vehicle" required>
+              <option value="">Select vehicle</option>
+              <option>Load Auto</option><option>Passenger Auto</option><option>Tata Ace</option>
+              <option>Van</option><option>Bike</option><option>Car</option><option>Tractor</option><option>Truck</option>
+            </select>
+          </label>
+          <label class="wide">What is the problem?<textarea name="issue" required minlength="3" maxlength="1000" rows="3" placeholder="Briefly describe the issue"></textarea></label>
+        </div>
+        <div class="location-row">
+          <button type="button" class="location-button" id="location-button">◎ Use My Current Location</button>
+          <span id="location-status" aria-live="polite">Location not added</span>
+        </div>
+        <p class="privacy-note">Your location is requested only when you press the button. It is included with your assistance request so the service team can find you.</p>
+        <button class="submit-button" type="submit" id="submit-button" disabled>Submit Emergency Request</button>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card"><div class="icon">⌖</div><h3>Shop location</h3><p>Jothula Nehru Shopping Complex, Near MRO Office, Jaggampeta 533435, Andhra Pradesh.</p><a href="https://maps.app.goo.gl/bntu5YtYeNsr69fp6?g_st=ac" target="_blank" rel="noopener">Open in Google Maps ↗</a></article>
+      <article class="info-card"><div class="icon">☎</div><h3>Need immediate help?</h3><p>Call our emergency assistance number.</p><a href="tel:+919391285351">+91 93912 85351</a><a href="https://wa.me/919391285351" target="_blank" rel="noopener">WhatsApp ↗</a></article>
+    </section>
+  </main>
+  <footer>RAMU AUTOMOBILE · Emergency Roadside Assistance</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
