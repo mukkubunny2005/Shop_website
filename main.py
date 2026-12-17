@@ -31,7 +31,7 @@ class AssistanceRequest(BaseModel):
     @field_validator("phone")
     @classmethod
     def valid_phone(cls, value: str) -> str:
-        digits = re.sub(r"\\D", "", value)
+        digits = re.sub(r"\D", "", value)
         if len(digits) < 10 or len(digits) > 13:
             raise ValueError("Enter a valid phone number")
         return value
